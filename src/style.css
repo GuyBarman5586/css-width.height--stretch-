@@ -1,0 +1,98 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}       
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+.content {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.container {
+    height: 80%;
+    width: 30%;
+    background-color: lightblue;
+    border: 2px solid blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    font-family: Arial, sans-serif;
+}
+.container:hover {
+    background-color: deepskyblue;
+    cursor: pointer;
+}   
+.container:active {
+    background-color: dodgerblue;
+}   
+.container:visited {
+    background-color: lightblue;
+}   
+.container:focus {
+    outline: 3px solid orange;
+}   
+.container:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}   
+.container::before {
+    content: ">> ";
+}   
+.container::after {
+    content: " <<";
+}   
+.container:nth-child(odd) {
+    background-color: lightgreen;
+    border-color: green;
+}
+.container:nth-child(odd):hover {
+    background-color: limegreen;
+}.container:nth-child(odd):active {
+    background-color: green;
+}
+.container:nth-child(odd):visited {
+    background-color: lightgreen;
+}
+.container:nth-child(odd):focus {
+    outline-color: darkgreen;
+}                   
+.container:nth-child(odd)::before {
+    content: "[ ";
+}   
+.container:nth-child(odd)::after {
+    content: " ]";
+}
+.container:nth-child(even) {
+    background-color: lightcoral;
+    border-color: red;
+}
+.container:nth-child(even):hover {
+    background-color: salmon;
+}
+.container:nth-child(even):active {
+    background-color: red;
+}
+.container:nth-child(even):visited {
+    background-color: lightcoral;
+}
+.container:nth-child(even):focus {
+    outline-color: darkred;
+}                   
+.container:nth-child(even)::before {
+    content: "{ ";
+}   
+.container:nth-child(even)::after {
+    content: " }";
+}
